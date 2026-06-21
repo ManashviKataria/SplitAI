@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  /* -- Split AI design tokens: a printed receipt, lit on a dark counter -- */
+  --counter: #182420;       /* page background — the countertop */
+  --counter-deep: #0f1815;  /* shadow pooling under the receipt */
+  --paper: #f1ede1;         /* the receipt itself */
+  --paper-edge: #ddd6bf;    /* perforation / fold shade */
+  --ink: #221f18;           /* primary printed text */
+  --ink-faint: #8a8270;     /* faded thermal-print meta text */
+  --stamp-red: #a8392f;     /* debits / primary CTA stamp */
+  --stamp-red-deep: #832c24;
+  --ledger-green: #2e6f4e;  /* credits */
+  --rule: #c9c2aa;          /* dashed divider */
+  --focus: #2f6f9e;
+
+  --font-mono: "Space Mono", "IBM Plex Mono", ui-monospace, monospace;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: radial-gradient(ellipse at 50% -10%, #233832 0%, var(--counter) 55%, var(--counter-deep) 100%);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
